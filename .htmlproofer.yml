@@ -1,0 +1,4 @@
+allow_hash_href: true
+ignore_empty_alt: true
+disable_external: true
+enforce_https: true
