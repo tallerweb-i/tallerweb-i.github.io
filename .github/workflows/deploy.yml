@@ -52,6 +52,7 @@ jobs:
         run: bundle exec htmlproofer ./_site --allow-hash-href --ignore-empty-alt --disable-external
 
       - name: Subir artefacto
+        if: success()
         uses: actions/upload-pages-artifact@v3
 
   deploy:
