@@ -1,0 +1,20 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "Este es un proyecto de blog minimalista diseñado para ser desplegado en **GitHub Pages**. Utiliza **Jekyll** como generador de sitios estáticos y **Bulma CSS** para un diseño moderno y responsive.",
+  "main": "index.js",
+  "scripts": {
+    "lint:md": "markdownlint '**/*.md' --ignore _site --ignore node_modules",
+    "lint:css": "stylelint 'assets/css/*.css'",
+    "lint": "npm run lint:md && npm run lint:css",
+    "test": "npm run lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "markdownlint-cli": "^0.48.0",
+    "stylelint": "^16.26.1",
+    "stylelint-config-standard": "^39.0.1"
+  }
+}

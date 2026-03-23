@@ -1,0 +1,35 @@
+# --- Jekyll / Build Outputs ---
+# Esta es la carpeta que Jekyll genera al compilar. GitHub Pages la ignora 
+# porque ellos compilan el sitio por su cuenta.
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# --- Assets & CSS ---
+# Cache de Sass (si usas Bulma o Sass)
+.sass-cache/
+
+# --- Dependencias de Ruby (Bundler) ---
+vendor/
+.bundle/
+
+# --- Configuración del Editor / SO ---
+# Archivos específicos de IDEs como VS Code o sistemas Linux
+.vscode/
+.DS_Store
+*.swp
+*.log
+
+# --- JetBrains (IntelliJ, WebStorm, etc.) ---
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# --- Herramientas de Desarrollo / Navegador ---
+.well-known/
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*

@@ -1,0 +1,64 @@
+/* Configuración para Sticky Footer con Flexbox */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ocupa al menos el 100% de la altura de la pantalla */
+}
+
+/* El contenido principal crece para ocupar el espacio disponible */
+main.section {
+  flex: 1 0 auto;
+  padding-top: 3rem !important;
+}
+
+/* El footer se mantiene al final */
+.footer {
+  flex-shrink: 0;
+  padding: 3rem 1.5rem 6rem; /* Ajuste de padding de Bulma */
+}
+
+/* Color personalizado para el Header */
+.navbar.is-custom {
+  background-color: #7b00ff !important;
+}
+
+.navbar.is-custom .navbar-item, 
+.navbar.is-custom .navbar-link {
+  color: white !important;
+}
+
+.navbar.is-custom .navbar-item:hover, 
+.navbar.is-custom .navbar-link:hover {
+  background-color: #6200cc !important;
+  color: white !important;
+}
+
+.navbar {
+  min-height: 3.25rem !important;
+}
+
+/* Ajustes para el botón de tema */
+#theme-toggle, #theme-toggle-mobile {
+  cursor: pointer;
+  border: none !important;
+  background: transparent !important;
+  font-size: 1.5rem;
+  text-decoration: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#theme-toggle:focus, #theme-toggle-mobile:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.button.is-ghost {
+  text-decoration: none !important;
+}

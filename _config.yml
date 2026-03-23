@@ -1,0 +1,16 @@
+title: TWI Blog
+description: >-
+  TWI - Blog.
+baseurl: "" # Vacío para que el sitio sea https://tallerweb-i.github.io/
+url: "https://tallerweb-i.github.io"
+
+# No usamos remote_theme para evitar conflictos de estilos con Bulma
+# remote_theme: jekyll/minima
+
+plugins:
+  - jekyll-remote-theme
+
+header_pages:
+  - index.md
+  - contenidos.md
+  - faq.md
